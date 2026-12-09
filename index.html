@@ -11,26 +11,67 @@
     #particles{position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:0}
     .particle{position:absolute;border-radius:50%;background:rgba(255,255,255,0.15);animation:float linear infinite}
     @keyframes float{0%{transform:translateY(100vh) scale(0);opacity:0}10%{opacity:1}90%{opacity:1}100%{transform:translateY(-100px) scale(1);opacity:0}}
+
+    /* NAV */
     nav{position:relative;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:20px 50px;background:rgba(255,255,255,0.05);backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,0.1)}
     .logo{display:flex;align-items:center;gap:10px;font-size:1.5rem;font-weight:800;letter-spacing:2px}
-    .logo-icon{width:45px;height:45px;background:linear-gradient(135deg,#74ebd5,#9face6);border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.4rem;box-shadow:0 0 20px rgba(116,235,213,0.4);animation:pulse 2s infinite}
+    .logo-icon{width:50px;height:50px;background:linear-gradient(135deg,#74ebd5,#9face6);border-radius:12px;display:flex;align-items:center;justify-content:center;box-shadow:0 0 20px rgba(116,235,213,0.4);animation:pulse 2s infinite}
     @keyframes pulse{0%,100%{box-shadow:0 0 20px rgba(116,235,213,0.4)}50%{box-shadow:0 0 40px rgba(116,235,213,0.8)}}
     .logo span{color:#74ebd5}
     .nav-tag{background:rgba(116,235,213,0.2);border:1px solid #74ebd5;padding:6px 18px;border-radius:20px;font-size:0.8rem;color:#74ebd5}
+
+    /* HERO */
     .hero{position:relative;z-index:1;text-align:center;padding:80px 20px 50px}
     .dove{font-size:5rem;animation:doveFly 3s ease-in-out infinite;display:block;margin-bottom:20px;filter:drop-shadow(0 0 20px rgba(255,255,255,0.5))}
     @keyframes doveFly{0%,100%{transform:translateY(0) rotate(-5deg)}50%{transform:translateY(-20px) rotate(5deg)}}
     .hero h1{font-size:clamp(2.5rem,6vw,5rem);font-weight:800;line-height:1.1;margin-bottom:15px}
     .hero h1 .highlight{background:linear-gradient(135deg,#74ebd5,#9face6);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
     .hero p{font-size:1.2rem;color:rgba(255,255,255,0.7);max-width:600px;margin:0 auto 40px}
-    .counter-bar{display:flex;justify-content:center;gap:40px;margin-bottom:60px;flex-wrap:wrap}
-    .counter-item{text-align:center;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);padding:20px 35px;border-radius:20px;backdrop-filter:blur(5px)}
+
+    /* COUNTERS */
+    .counter-bar{display:flex;justify-content:center;gap:30px;margin-bottom:60px;flex-wrap:wrap}
+    .counter-item{text-align:center;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);padding:20px 30px;border-radius:20px;backdrop-filter:blur(5px)}
     .counter-item .num{font-size:2.5rem;font-weight:800;color:#74ebd5}
     .counter-item .label{font-size:0.85rem;color:rgba(255,255,255,0.6)}
-    .form-section{position:relative;z-index:1;max-width:700px;margin:0 auto 60px;padding:0 20px}
-    .form-card{background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.15);border-radius:25px;padding:40px;backdrop-filter:blur(15px);box-shadow:0 20px 60px rgba(0,0,0,0.3)}
-    .form-card h2{font-size:1.6rem;margin-bottom:25px;text-align:center}
-    .form-card h2 span{color:#74ebd5}
+
+    /* SECTIONS */
+    .section-wrapper{position:relative;z-index:1;max-width:900px;margin:0 auto 60px;padding:0 20px}
+    .section-card{background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.15);border-radius:25px;padding:40px;backdrop-filter:blur(15px);box-shadow:0 20px 60px rgba(0,0,0,0.3)}
+    .section-card h2{font-size:1.6rem;margin-bottom:25px;text-align:center}
+    .section-card h2 span{color:#74ebd5}
+
+    /* PLEDGE */
+    .pledge-box{text-align:center}
+    .pledge-text{font-size:1.1rem;color:rgba(255,255,255,0.8);line-height:1.8;margin-bottom:25px;font-style:italic;border-left:3px solid #74ebd5;padding-left:20px;text-align:left}
+    .pledge-btn{background:linear-gradient(135deg,#74ebd5,#9face6);color:#0f2027;border:none;padding:16px 50px;border-radius:50px;font-size:1.1rem;font-weight:700;cursor:pointer;transition:all 0.3s;letter-spacing:1px}
+    .pledge-btn:hover{transform:translateY(-3px);box-shadow:0 15px 40px rgba(116,235,213,0.4)}
+    .pledge-btn:disabled{opacity:0.6;cursor:not-allowed;transform:none}
+    .pledge-count{margin-top:20px;font-size:1.3rem;font-weight:700;color:#74ebd5}
+
+    /* CHALLENGE */
+    .challenge-box{text-align:center}
+    .challenge-day{font-size:0.85rem;color:rgba(255,255,255,0.5);margin-bottom:10px}
+    .challenge-text{font-size:1.4rem;font-weight:700;margin-bottom:25px;line-height:1.5}
+    .challenge-btn{background:linear-gradient(135deg,#74ebd5,#9face6);color:#0f2027;border:none;padding:14px 40px;border-radius:50px;font-size:1rem;font-weight:700;cursor:pointer;transition:all 0.3s}
+    .challenge-btn:hover{transform:translateY(-3px);box-shadow:0 15px 40px rgba(116,235,213,0.4)}
+    .challenge-btn:disabled{opacity:0.6;cursor:not-allowed;transform:none}
+    .challenge-count{margin-top:15px;font-size:1.1rem;color:#74ebd5;font-weight:700}
+
+    /* QUIZ */
+    .quiz-box{text-align:center}
+    .quiz-question{font-size:1.3rem;font-weight:600;margin-bottom:25px;line-height:1.5}
+    .quiz-options{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin-bottom:20px}
+    .quiz-opt{background:rgba(255,255,255,0.08);border:2px solid rgba(255,255,255,0.15);border-radius:15px;padding:15px;cursor:pointer;transition:all 0.3s;font-size:0.95rem;color:white;font-family:'Poppins',sans-serif}
+    .quiz-opt:hover{border-color:#74ebd5;background:rgba(116,235,213,0.1)}
+    .quiz-opt.correct{border-color:#74ebd5;background:rgba(116,235,213,0.2)}
+    .quiz-opt.wrong{border-color:#ff6b6b;background:rgba(255,107,107,0.2)}
+    .quiz-result{font-size:1.1rem;font-weight:700;margin-top:15px;min-height:30px}
+    .quiz-next{background:linear-gradient(135deg,#74ebd5,#9face6);color:#0f2027;border:none;padding:12px 35px;border-radius:50px;font-size:1rem;font-weight:700;cursor:pointer;transition:all 0.3s;margin-top:15px;display:none}
+    .quiz-next:hover{transform:translateY(-3px)}
+    .quiz-score{font-size:1.5rem;font-weight:800;color:#74ebd5;display:none}
+    .quiz-badge{font-size:3rem;display:none}
+
+    /* FORM */
     .input-group{display:flex;flex-direction:column;gap:15px}
     .input-group input,.input-group textarea{background:rgba(255,255,255,0.08);border:2px solid rgba(255,255,255,0.1);border-radius:15px;padding:15px 20px;color:white;font-family:'Poppins',sans-serif;font-size:1rem;transition:all 0.3s;outline:none;resize:none}
     .input-group input::placeholder,.input-group textarea::placeholder{color:rgba(255,255,255,0.4)}
@@ -42,6 +83,8 @@
     .submit-btn{background:linear-gradient(135deg,#74ebd5,#9face6);color:#0f2027;border:none;padding:16px 40px;border-radius:50px;font-size:1.1rem;font-weight:700;cursor:pointer;transition:all 0.3s;width:100%;letter-spacing:1px}
     .submit-btn:hover{transform:translateY(-3px);box-shadow:0 15px 40px rgba(116,235,213,0.4)}
     .submit-btn:disabled{opacity:0.6;cursor:not-allowed;transform:none}
+
+    /* WALL */
     .wall-section{position:relative;z-index:1;max-width:1200px;margin:0 auto;padding:0 20px 80px}
     .wall-title{text-align:center;font-size:2rem;font-weight:700;margin-bottom:40px}
     .wall-title span{color:#74ebd5}
@@ -50,32 +93,63 @@
     @keyframes cardIn{to{transform:scale(1);opacity:1}}
     .msg-card::before{content:'"';position:absolute;top:-10px;left:15px;font-size:5rem;opacity:0.15;font-family:Georgia,serif;line-height:1}
     .msg-card .msg-text{font-size:1rem;line-height:1.6;margin-bottom:15px;position:relative;z-index:1}
-    .msg-card .msg-footer{display:flex;justify-content:space-between;align-items:center;font-size:0.8rem;opacity:0.7;border-top:1px solid rgba(255,255,255,0.15);padding-top:12px}
     .msg-card .msg-name{font-weight:600;font-size:0.95rem}
-    .like-btn{background:rgba(255,255,255,0.1);border:none;color:white;padding:5px 12px;border-radius:20px;cursor:pointer;font-size:0.85rem;transition:all 0.2s}
-    .like-btn:hover{background:rgba(255,255,255,0.25);transform:scale(1.1)}
+    .msg-card .msg-footer{display:flex;justify-content:space-between;align-items:center;border-top:1px solid rgba(255,255,255,0.15);padding-top:12px;flex-wrap:wrap;gap:8px}
+
+    /* REACTIONS */
+    .reactions{display:flex;gap:6px;flex-wrap:wrap}
+    .react-btn{background:rgba(255,255,255,0.1);border:none;color:white;padding:4px 10px;border-radius:20px;cursor:pointer;font-size:0.85rem;transition:all 0.2s}
+    .react-btn:hover{background:rgba(255,255,255,0.25);transform:scale(1.15)}
+    .react-btn.active{background:rgba(116,235,213,0.3);border:1px solid #74ebd5}
+
+    /* SHARE */
+    .share-row{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+    .share-btn{background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.15);color:white;padding:5px 12px;border-radius:20px;cursor:pointer;font-size:0.8rem;transition:all 0.2s;font-family:'Poppins',sans-serif}
+    .share-btn:hover{background:rgba(116,235,213,0.2);border-color:#74ebd5}
+
+    /* TOAST */
     .toast{position:fixed;bottom:30px;left:50%;transform:translateX(-50%) translateY(100px);background:linear-gradient(135deg,#74ebd5,#9face6);color:#0f2027;padding:15px 30px;border-radius:50px;font-weight:700;font-size:1rem;z-index:1000;transition:transform 0.4s cubic-bezier(0.175,0.885,0.32,1.275);box-shadow:0 10px 30px rgba(116,235,213,0.4)}
     .toast.show{transform:translateX(-50%) translateY(0)}
     .loading{text-align:center;padding:40px;color:rgba(255,255,255,0.5);grid-column:1/-1;font-size:1.2rem}
     .empty-state{text-align:center;padding:60px 20px;color:rgba(255,255,255,0.4);grid-column:1/-1}
     .empty-state .icon{font-size:4rem;display:block;margin-bottom:15px}
+
+    /* FOOTER */
     footer{position:relative;z-index:1;text-align:center;padding:30px;background:rgba(0,0,0,0.3);border-top:1px solid rgba(255,255,255,0.08);color:rgba(255,255,255,0.4);font-size:0.85rem}
     footer span{color:#74ebd5;font-weight:600}
-    @media(max-width:600px){nav{padding:15px 20px}.form-card{padding:25px 20px}}
+    @media(max-width:600px){nav{padding:15px 20px}.section-card{padding:25px 20px}.quiz-options{grid-template-columns:1fr}}
   </style>
 </head>
 <body>
 
 <div id="particles"></div>
 
+<!-- NAV -->
 <nav>
   <div class="logo">
-    <div class="logo-icon">🦊</div>
+    <div class="logo-icon">
+      <svg width="34" height="34" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <ellipse cx="50" cy="62" rx="28" ry="22" fill="white"/>
+        <ellipse cx="50" cy="38" rx="20" ry="18" fill="white"/>
+        <polygon points="32,26 22,6 42,22" fill="white"/>
+        <polygon points="34,24 26,10 40,22" fill="#9face6"/>
+        <polygon points="68,26 78,6 58,22" fill="white"/>
+        <polygon points="66,24 74,10 60,22" fill="#9face6"/>
+        <ellipse cx="43" cy="36" rx="4" ry="4.5" fill="#203a43"/>
+        <ellipse cx="57" cy="36" rx="4" ry="4.5" fill="#203a43"/>
+        <circle cx="45" cy="34" r="1.5" fill="white"/>
+        <circle cx="59" cy="34" r="1.5" fill="white"/>
+        <ellipse cx="50" cy="45" rx="3.5" ry="2.5" fill="#9face6"/>
+        <ellipse cx="76" cy="68" rx="14" ry="9" fill="white" transform="rotate(-30 76 68)"/>
+        <ellipse cx="80" cy="65" rx="6" ry="4" fill="#74ebd5" transform="rotate(-30 80 65)"/>
+      </svg>
+    </div>
     SNOW<span>FOX</span>
   </div>
   <div class="nav-tag">🕊️ Peace Project</div>
 </nav>
 
+<!-- HERO -->
 <section class="hero">
   <span class="dove">🕊️</span>
   <h1>Spread the <span class="highlight">Peace</span><br/>One Message at a Time</h1>
@@ -87,13 +161,63 @@
     </div>
     <div class="counter-item">
       <div class="num" id="likeCount">0</div>
-      <div class="label">❤️ Likes</div>
+      <div class="label">❤️ Reactions</div>
+    </div>
+    <div class="counter-item">
+      <div class="num" id="pledgeCount">0</div>
+      <div class="label">✊ Pledges</div>
     </div>
   </div>
 </section>
 
-<section class="form-section">
-  <div class="form-card">
+<!-- PEACE PLEDGE -->
+<div class="section-wrapper">
+  <div class="section-card">
+    <h2>✊ Take the <span>Peace Pledge</span></h2>
+    <div class="pledge-box">
+      <p class="pledge-text">
+        "I pledge to choose kindness over anger,<br/>
+        understanding over judgment,<br/>
+        and peace over conflict.<br/>
+        I will be a voice for harmony in my world."
+      </p>
+      <button class="pledge-btn" id="pledgeBtn" onclick="takePledge()">✊ I Take This Pledge!</button>
+      <div class="pledge-count" id="pledgeCounter">🕊️ 0 people have pledged for peace</div>
+    </div>
+  </div>
+</div>
+
+<!-- DAILY CHALLENGE -->
+<div class="section-wrapper">
+  <div class="section-card">
+    <h2>🎯 Daily <span>Peace Challenge</span></h2>
+    <div class="challenge-box">
+      <div class="challenge-day" id="challengeDay">Today's Challenge</div>
+      <div class="challenge-text" id="challengeText">Loading...</div>
+      <button class="challenge-btn" id="challengeBtn" onclick="completeChallenge()">✅ I Did It!</button>
+      <div class="challenge-count" id="challengeCounter">👥 0 people completed this challenge today</div>
+    </div>
+  </div>
+</div>
+
+<!-- QUIZ -->
+<div class="section-wrapper">
+  <div class="section-card">
+    <h2>🧠 <span>Peace Quiz</span></h2>
+    <div class="quiz-box">
+      <div class="quiz-badge" id="quizBadge">🏆</div>
+      <div class="quiz-score" id="quizScore"></div>
+      <div class="quiz-question" id="quizQuestion"></div>
+      <div class="quiz-options" id="quizOptions"></div>
+      <div class="quiz-result" id="quizResult"></div>
+      <button class="quiz-next" id="quizNext" onclick="nextQuestion()">Next Question ➡️</button>
+    </div>
+  </div>
+</div>
+
+<!-- ADD MESSAGE -->
+<div class="section-wrapper">
+  <div class="section-card">
     <h2>✍️ Add Your <span>Peace Message</span></h2>
     <div class="input-group">
       <input type="text" id="nameInput" placeholder="✨ Your name..." maxlength="30"/>
@@ -110,8 +234,9 @@
       <button class="submit-btn" id="submitBtn" onclick="addMessage()">🕊️ Send My Peace Message</button>
     </div>
   </div>
-</section>
+</div>
 
+<!-- PEACE WALL -->
 <section class="wall-section">
   <h2 class="wall-title">🌍 The <span>Peace Wall</span></h2>
   <div class="messages-grid" id="messagesGrid">
@@ -127,7 +252,7 @@
 
 <script type="module">
   import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-app.js";
-  import { getDatabase, ref, push, onValue, runTransaction }
+  import { getDatabase, ref, push, onValue, runTransaction, set, get }
     from "https://www.gstatic.com/firebasejs/10.12.0/firebase-database.js";
 
   const firebaseConfig = {
@@ -145,8 +270,7 @@
   const db      = getDatabase(app);
   const msgsRef = ref(db, 'messages');
 
-  let selectedColor = "linear-gradient(135deg,rgba(26,74,107,0.7),rgba(45,106,159,0.7))";
-
+  // ===== PARTICLES =====
   const container = document.getElementById('particles');
   for(let i = 0; i < 40; i++){
     const p = document.createElement('div');
@@ -158,12 +282,169 @@
     container.appendChild(p);
   }
 
+  // ===== COLOR PICKER =====
+  let selectedColor = "linear-gradient(135deg,rgba(26,74,107,0.7),rgba(45,106,159,0.7))";
   window.selectColor = function(btn){
     document.querySelectorAll('.color-btn').forEach(b => b.classList.remove('active'));
     btn.classList.add('active');
     selectedColor = btn.dataset.color;
   }
 
+  // ===== PLEDGE =====
+  const pledgeRef = ref(db, 'pledges');
+  onValue(pledgeRef, (snap) => {
+    const count = snap.val() || 0;
+    document.getElementById('pledgeCounter').textContent = `🕊️ ${count} people have pledged for peace`;
+    document.getElementById('pledgeCount').textContent   = count;
+  });
+
+  window.takePledge = function(){
+    if(localStorage.getItem('pledged')){
+      showToast('💛 You already took the pledge! Thank you!', true);
+      return;
+    }
+    runTransaction(pledgeRef, (val) => (val || 0) + 1);
+    localStorage.setItem('pledged', '1');
+    const btn = document.getElementById('pledgeBtn');
+    btn.disabled    = true;
+    btn.textContent = '✅ Pledged! Thank You!';
+    showToast('✊ Thank you for pledging for peace!');
+  }
+
+  if(localStorage.getItem('pledged')){
+    const btn = document.getElementById('pledgeBtn');
+    btn.disabled    = true;
+    btn.textContent = '✅ Pledged! Thank You!';
+  }
+
+  // ===== DAILY CHALLENGE =====
+  const challenges = [
+    "😊 Compliment 3 people today!",
+    "🤝 Help someone without being asked!",
+    "💬 Listen to someone without interrupting!",
+    "📝 Write a kind note to a friend!",
+    "🌍 Learn one fact about another culture!",
+    "🤗 Forgive someone who hurt you!",
+    "🕊️ Spread a positive message on social media!",
+    "🌱 Do one act of kindness for a stranger!"
+  ];
+
+  const today      = new Date();
+  const dayIndex   = today.getDay();
+  const todayKey   = today.toISOString().split('T')[0];
+  const challengeText = challenges[dayIndex];
+  document.getElementById('challengeText').textContent = challengeText;
+  document.getElementById('challengeDay').textContent  =
+    '📅 ' + today.toLocaleDateString('en-GB', { weekday:'long', day:'2-digit', month:'long' });
+
+  const challengeRef = ref(db, 'challenges/' + todayKey);
+  onValue(challengeRef, (snap) => {
+    const count = snap.val() || 0;
+    document.getElementById('challengeCounter').textContent = `👥 ${count} people completed this challenge today`;
+  });
+
+  window.completeChallenge = function(){
+    if(localStorage.getItem('challenge_' + todayKey)){
+      showToast('💛 You already completed today\'s challenge!', true);
+      return;
+    }
+    runTransaction(challengeRef, (val) => (val || 0) + 1);
+    localStorage.setItem('challenge_' + todayKey, '1');
+    const btn = document.getElementById('challengeBtn');
+    btn.disabled    = true;
+    btn.textContent = '✅ Challenge Completed!';
+    showToast('🎯 Amazing! You completed the peace challenge!');
+  }
+
+  if(localStorage.getItem('challenge_' + todayKey)){
+    const btn = document.getElementById('challengeBtn');
+    btn.disabled    = true;
+    btn.textContent = '✅ Challenge Completed!';
+  }
+
+  // ===== QUIZ =====
+  const quizData = [
+    { q:"What does the white dove symbolize?", opts:["War","Peace","Freedom","Love"], correct:1 },
+    { q:"Which organization awards the Nobel Peace Prize?", opts:["The UN","The EU","Norwegian Committee","UNESCO"], correct:2 },
+    { q:"What does 'Peace' mean in Arabic?", opts:["Salam","Shalom","Pax","Paix"], correct:0 },
+    { q:"The olive branch is a symbol of?", opts:["Victory","Courage","Peace","Strength"], correct:2 },
+    { q:"In which city is the United Nations headquartered?", opts:["Paris","London","New York","Geneva"], correct:2 },
+    { q:"What color is most associated with peace?", opts:["Red","Blue","White","Green"], correct:2 },
+    { q:"Who was Martin Luther King Jr.?", opts:["A president","A peace activist","A scientist","A soldier"], correct:1 },
+    { q:"What does the rainbow symbolize in many cultures?", opts:["Storm","Hope & Peace","Danger","Power"], correct:1 }
+  ];
+
+  let currentQ    = 0;
+  let score       = 0;
+  let answered    = false;
+
+  function loadQuestion(){
+    if(currentQ >= quizData.length){
+      endQuiz();
+      return;
+    }
+    answered = false;
+    const q   = quizData[currentQ];
+    document.getElementById('quizQuestion').textContent = `Q${currentQ + 1}: ${q.q}`;
+    document.getElementById('quizResult').textContent   = '';
+    document.getElementById('quizNext').style.display   = 'none';
+    const opts = document.getElementById('quizOptions');
+    opts.innerHTML = '';
+    q.opts.forEach((opt, i) => {
+      const btn = document.createElement('button');
+      btn.className   = 'quiz-opt';
+      btn.textContent = opt;
+      btn.onclick     = () => answerQuiz(i, btn);
+      opts.appendChild(btn);
+    });
+  }
+
+  window.answerQuiz = function(i, btn){
+    if(answered) return;
+    answered = true;
+    const correct = quizData[currentQ].correct;
+    const allBtns = document.querySelectorAll('.quiz-opt');
+    allBtns[correct].classList.add('correct');
+    if(i === correct){
+      score++;
+      document.getElementById('quizResult').textContent = '✅ Correct! Well done!';
+      document.getElementById('quizResult').style.color = '#74ebd5';
+    } else {
+      btn.classList.add('wrong');
+      document.getElementById('quizResult').textContent = '❌ Not quite! The correct answer is highlighted.';
+      document.getElementById('quizResult').style.color = '#ff6b6b';
+    }
+    document.getElementById('quizNext').style.display = 'inline-block';
+  }
+
+  window.nextQuestion = function(){
+    currentQ++;
+    loadQuestion();
+  }
+
+  function endQuiz(){
+    document.getElementById('quizQuestion').textContent = '';
+    document.getElementById('quizOptions').innerHTML    = '';
+    document.getElementById('quizResult').textContent   = '';
+    document.getElementById('quizNext').style.display   = 'none';
+
+    const badge = document.getElementById('quizBadge');
+    const scoreEl = document.getElementById('quizScore');
+    badge.style.display  = 'block';
+    scoreEl.style.display = 'block';
+
+    let title = '';
+    if(score >= 7)      { badge.textContent = '🏆'; title = 'Peace Ambassador!'; }
+    else if(score >= 5) { badge.textContent = '🕊️'; title = 'Peace Advocate!'; }
+    else if(score >= 3) { badge.textContent = '🌱'; title = 'Peace Learner!'; }
+    else                { badge.textContent = '📚'; title = 'Keep Learning!'; }
+
+    scoreEl.textContent = `You scored ${score}/${quizData.length} — ${title}`;
+  }
+
+  loadQuestion();
+
+  // ===== MESSAGES (REALTIME) =====
   onValue(msgsRef, (snapshot) => {
     const grid = document.getElementById('messagesGrid');
     grid.innerHTML = '';
@@ -177,31 +458,79 @@
     }
 
     const msgs = Object.entries(data).reverse();
-    let totalLikes = 0;
+    let totalReactions = 0;
 
-    msgs.forEach(([key, m], i) => {
-      totalLikes += (m.likes || 0);
+    msgs.forEach(([key, m], idx) => {
+      const reactions = m.reactions || {};
+      const totalR = Object.values(reactions).reduce((s, v) => s + v, 0);
+      totalReactions += totalR;
+
       const card = document.createElement('div');
       card.className = 'msg-card';
-      card.style.background = m.color;
-      card.style.animationDelay = (i * 0.07) + 's';
+      card.style.background   = m.color;
+      card.style.animationDelay = (idx * 0.07) + 's';
+
+      const reactionEmojis = ['🕊️','❤️','👏','🌍','✨'];
+      const reactBtns = reactionEmojis.map(e => {
+        const count   = reactions[e] || 0;
+        const likedKey = `reacted_${key}_${e}`;
+        const isActive = localStorage.getItem(likedKey) ? 'active' : '';
+        return `<button class="react-btn ${isActive}" onclick="addReaction('${key}','${e}',this)">${e} ${count}</button>`;
+      }).join('');
+
+      const msgText = esc(m.text);
+      const shareUrl = encodeURIComponent(window.location.href);
+      const shareText = encodeURIComponent(`"${m.text}" — ${m.name} 🕊️ Peace Wall`);
+
       card.innerHTML = `
         <div class="msg-name">✨ ${esc(m.name)}
           <span style="opacity:0.6;font-size:0.8rem;">— ${esc(m.country)}</span>
         </div>
         <br/>
-        <div class="msg-text">${esc(m.text)}</div>
+        <div class="msg-text">${msgText}</div>
+        <div class="reactions">${reactBtns}</div>
         <div class="msg-footer">
-          <span>🕐 ${esc(m.time)}</span>
-          <button class="like-btn" onclick="likeMsg('${key}')">❤️ ${m.likes || 0}</button>
+          <span style="font-size:0.8rem;opacity:0.6">🕐 ${esc(m.time)}</span>
+        </div>
+        <div class="share-row">
+          <button class="share-btn" onclick="shareWA('${shareText}')">📱 WhatsApp</button>
+          <button class="share-btn" onclick="shareTwitter('${shareText}','${shareUrl}')">🐦 Twitter</button>
+          <button class="share-btn" onclick="copyMsg('${msgText}')">📋 Copy</button>
         </div>`;
       grid.appendChild(card);
     });
 
     document.getElementById('msgCount').textContent  = msgs.length;
-    document.getElementById('likeCount').textContent = totalLikes;
+    document.getElementById('likeCount').textContent = totalReactions;
   });
 
+  // ===== ADD REACTION =====
+  window.addReaction = function(key, emoji, btn){
+    const likedKey = `reacted_${key}_${emoji}`;
+    if(localStorage.getItem(likedKey)){
+      showToast('💛 You already reacted with ' + emoji, true);
+      return;
+    }
+    const emojiKey = emoji.codePointAt(0).toString(16);
+    runTransaction(ref(db, `messages/${key}/reactions/${emoji}`), (val) => (val || 0) + 1);
+    localStorage.setItem(likedKey, '1');
+    btn.classList.add('active');
+    showToast(emoji + ' Reaction added!');
+  }
+
+  // ===== SHARE =====
+  window.shareWA = function(text){
+    window.open(`https://wa.me/?text=${text}`, '_blank');
+  }
+  window.shareTwitter = function(text, url){
+    window.open(`https://twitter.com/intent/tweet?text=${text}&url=${url}`, '_blank');
+  }
+  window.copyMsg = function(text){
+    navigator.clipboard.writeText(text);
+    showToast('📋 Message copied!');
+  }
+
+  // ===== ADD MESSAGE =====
   window.addMessage = async function(){
     const name    = document.getElementById('nameInput').value.trim();
     const country = document.getElementById('countryInput').value.trim();
@@ -222,11 +551,11 @@
 
     await push(msgsRef, {
       name,
-      country : country || 'World 🌍',
+      country  : country || 'World 🌍',
       text,
-      color   : selectedColor,
+      color    : selectedColor,
       time,
-      likes   : 0
+      reactions: {}
     });
 
     document.getElementById('nameInput').value    = '';
@@ -239,20 +568,10 @@
     document.querySelector('.wall-section').scrollIntoView({ behavior: 'smooth' });
   }
 
-  window.likeMsg = function(key){
-    const likedKey = 'liked_' + key;
-    if(localStorage.getItem(likedKey)){
-      showToast('💛 You already liked this message!', true);
-      return;
-    }
-    runTransaction(ref(db, 'messages/' + key + '/likes'), (val) => (val || 0) + 1);
-    localStorage.setItem(likedKey, '1');
-    showToast('❤️ Thank you for spreading love!');
-  }
-
+  // ===== TOAST =====
   window.showToast = function(msg, warn = false){
     const t = document.getElementById('toast');
-    t.textContent  = msg;
+    t.textContent = msg;
     t.style.background = warn
       ? 'linear-gradient(135deg,#f7971e,#ffd200)'
       : 'linear-gradient(135deg,#74ebd5,#9face6)';
